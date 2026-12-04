@@ -7,8 +7,13 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "$schema": "zed://schemas/settings",
   "agent": {
     "dock": "right",
+    "threads_sidebar": {
+      "auto_open": false,
+      "position": "right",
+    },
   },
   "autosave": {
     "after_delay": {
@@ -17,6 +22,9 @@
   },
   "base_keymap": "VSCode",
   "buffer_font_size": 13,
+  "buffer_font_features": {
+    "calt": false, // Disable ligatures
+  },
   "code_lens": "on",
   "collaboration_panel": {
     "button": false,
@@ -24,6 +32,9 @@
   "colorize_brackets": true,
   "edit_predictions": {
     "mode": "subtle",
+  },
+  "debugger": {
+    "dock": "bottom",
   },
   "diff_view_style": "split",
   "format_on_save": "on",
@@ -53,6 +64,10 @@
   "tab_size": 2,
   "tabs": {
     "git_status": true,
+  },
+  "terminal": {
+    "dock": "bottom",
+    "show_count_badge": true,
   },
   "theme": {
     "dark": "Min Dark (Blurred)",
