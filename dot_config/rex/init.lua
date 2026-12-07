@@ -1,5 +1,5 @@
 local function terminal_action(name, title, key)
-  rex.action{
+  rex.action {
     name = name,
     title = title,
     run = function(ctx)
@@ -17,3 +17,6 @@ end
 
 terminal_action("lazygit", "Open LazyGit", "cmd+shift+l")
 terminal_action("opencode", "Open OpenCode", "cmd+shift+o")
+
+-- Keyboard Shortcuts
+rex.bind("alt+cmd+tab", "pane.new_floating")
