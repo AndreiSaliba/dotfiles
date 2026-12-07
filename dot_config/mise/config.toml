@@ -1,8 +1,9 @@
 [tools]
-node = "lts"
 go = "latest"
-lazygit = "latest"
+golangci-lint = "latest"
 lazydocker = "latest"
+lazygit = "latest"
+node = "lts"
 opencode = "latest"
 
 [settings]
